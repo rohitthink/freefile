@@ -1,14 +1,24 @@
 apply plugin: 'com.android.application'
 
+def releaseStorePath = System.getenv('FREEFILE_ANDROID_KEYSTORE') ?: findProperty('FREEFILE_ANDROID_KEYSTORE') ?: '../freefile-release.keystore'
+def releaseKeyAlias = System.getenv('FREEFILE_ANDROID_KEY_ALIAS') ?: findProperty('FREEFILE_ANDROID_KEY_ALIAS') ?: 'freefile'
+def releaseStorePassword = System.getenv('FREEFILE_ANDROID_STORE_PASSWORD') ?: findProperty('FREEFILE_ANDROID_STORE_PASSWORD')
+def releaseKeyPassword = System.getenv('FREEFILE_ANDROID_KEY_PASSWORD') ?: findProperty('FREEFILE_ANDROID_KEY_PASSWORD')
+def hasReleaseSigning = releaseStorePassword && releaseKeyPassword && file(releaseStorePath).exists()
+
 android {
     namespace = "com.freefile.itr"
     compileSdk = rootProject.ext.compileSdkVersion
     signingConfigs {
         release {
-            storeFile file('../freefile-release.keystore')
-            storePassword 'freefile123'
-            keyAlias 'freefile'
-            keyPassword 'freefile123'
+            storeFile file(releaseStorePath)
+            keyAlias releaseKeyAlias
+            if (releaseStorePassword) {
+                storePassword releaseStorePassword
+            }
+            if (releaseKeyPassword) {
+                keyPassword releaseKeyPassword
+            }
         }
     }
     defaultConfig {
@@ -26,7 +36,9 @@ android {
     }
     buildTypes {
         release {
-            signingConfig signingConfigs.release
+            if (hasReleaseSigning) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
