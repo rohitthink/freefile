@@ -97,14 +97,16 @@ Thanks for considering!
 
 | # | Directory | Status | PR Link | Notes |
 |---|-----------|--------|---------|-------|
-| 1 | Lissy93/awesome-privacy | PR OPEN | https://github.com/Lissy93/awesome-privacy/pull/500 | Added to Finance → Budgeting (YAML format) |
+| 1 | Lissy93/awesome-privacy | CLOSED (rejected) | https://github.com/Lissy93/awesome-privacy/pull/500 | Closed 2026-04-15 by owner: repo too new (<16 weeks), 0 stars, AI code flag. Resubmit at Day 14+ once stars grow past ~50 and repo has a longer track record. |
 | 2 | zhongkechen/awesome-local-first | PR OPEN | https://github.com/zhongkechen/awesome-local-first/pull/2 | Created new Finance category |
 | 3 | tauri-apps/awesome-tauri | PR OPEN | https://github.com/tauri-apps/awesome-tauri/pull/663 | Added to Finance section |
-| 4 | mjhea0/awesome-fastapi | PR OPEN | https://github.com/mjhea0/awesome-fastapi/pull/281 | Added to Open Source Projects |
+| 4 | mjhea0/awesome-fastapi | CLOSED | https://github.com/mjhea0/awesome-fastapi/pull/281 | Closed 2026-04-15 without merge; no maintainer comment. May resubmit later with matured repo. |
 | 5 | pluja/awesome-privacy | PR OPEN | https://github.com/pluja/awesome-privacy/pull/766 | Created new Tax Filing subsection |
 | 6 | awesome-selfhosted (GitLab) | NEEDS USER ACTION | - | Branch ready at github.com/rohitthink/awesome-selfhosted/tree/add-freefile-itr — submit manually via GitLab MR after creating GitLab account |
 | 7 | awesome-india | Not submitted | - | Identify specific awesome-india repo with active maintainer |
 | 8 | AlternativeTo | Not submitted | - | Submit manually at alternativeto.net — add as alternative to ClearTax, Quicko |
+
+**Active monitoring:** 2 PRs (awesome-local-first #2, awesome-tauri #663, pluja/awesome-privacy #766). PRs #500 and #281 are closed and no longer tracked by the daily scheduled checks.
 
 ## PR Monitoring
 
